@@ -1,0 +1,6 @@
+opencv-python
+ultralytics
+numpy
+Download YOLO model from:
+https://github.com/ultralytics/assets/releases/download/v8/yolov8x.pt
+https://github.com/ultralytics/assets/releases/download/v8/yolov8n.pt
